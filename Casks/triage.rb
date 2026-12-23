@@ -1,6 +1,6 @@
 cask "triage" do
-  version "0.3.3"
-  sha256 "69d1bf41f47cf7c02af009e84d093a72b3aa3ea324a79f2c78c0a9f59903d70c"
+  version "0.3.4"
+  sha256 "18f370237a0dd4979126780310756664052f7ce7b796fa5ea3f368e8d72ef2a3"
 
   url "https://github.com/dkeg/triage/releases/download/v#{version}/Triage-#{version}.zip"
   name "triage"
